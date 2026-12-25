@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+src/build/
+.DS_Store
