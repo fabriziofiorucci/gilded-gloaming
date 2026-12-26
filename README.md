@@ -199,6 +199,8 @@ In VICE 3.7.1 as a 16 KB PAL C16, all six streets were finished with every lante
 20 checks passed, and the tape image loaded and ran. The 20
 checks also passed as a Plus/4 and as an NTSC C16.
 
+Tested on real Commodore 16 hardware.
+
 ## Known limits
 
 - Where a lantern or a mote stands in front of the mountains, a small square of sky shows around it.
